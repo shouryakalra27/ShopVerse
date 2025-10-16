@@ -1,4 +1,4 @@
-# EStore - Complete E-commerce React App
+# ShopVerse - Complete E-commerce React App
 
 A comprehensive e-commerce application built with React, featuring all modern e-commerce functionalities with a clean white UI design.
 
